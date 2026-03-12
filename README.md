@@ -35,8 +35,8 @@ Below mentioned are some of the skills I have. _In any way it doesn't mean that 
 
 
 ## Github Stats
-![ArnabBCA's Stats](https://github-readme-stats.vercel.app/api?username=ArnabBCA&theme=radical&show_icons=true&hide_border=false&count_private=true)
-![ArnabBCA's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ArnabBCA&theme=radical&show_icons=true&hide_border=false&layout=compact)
+![ArnabBCA's Stats](https://github-readme-stats.vercel.app/api?username=Arnab0x&theme=radical&show_icons=true&hide_border=false&count_private=true)
+![ArnabBCA's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Arnab0x&theme=radical&show_icons=true&hide_border=false&layout=compact)
 
 ## Hacktoberfest Open Source Badges 2023-24
 [![An image of @arnabbca's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/arnabbca)](https://holopin.io/@arnabbca)
